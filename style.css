@@ -1,0 +1,56 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-color: palevioletred;
+    text-align: center;
+}
+
+h1 {
+    color: white;
+    font-family: "Montserrat", sans-serif;
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    font-size: 50px;
+}
+
+div img {
+    width: 100px;
+    height: 100px;
+    border-radius: 180px;
+    object-fit: cover;
+    transition: 0.3s;
+}
+
+div img:hover {
+    box-shadow: 0 0 67px rgba(60, 1, 1, 0.418) ; 
+    width: 120px;
+    height: 120px;
+}
+
+#myFav {
+   width: 90%;
+   height: 501px;
+   max-width: 501px;
+   margin: auto;
+   display: block;
+   box-shadow: 0 0 20px rgba(60, 1, 1, 0.418) ;
+   border-radius: 10px;
+   margin-bottom: 10px;
+   object-fit: cover;
+}
+
+div {
+   box-shadow: 0 0 20px rgba(60, 1, 1, 0.418) ;
+   display: inline-flex;
+   padding: 10px;
+   border-radius: 180px;
+   margin-bottom: 100px;
+   gap: 10px;
+}
+
+
+
